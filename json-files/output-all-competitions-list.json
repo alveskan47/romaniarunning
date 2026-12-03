@@ -360,12 +360,45 @@
       "year_2023": ""
     },
     {
+      "id": 707,
+      "name": "Alergare comunitară de Moș Nicolae",
+      "location": "Miercurea Ciuc",
+      "county": "HR",
+      "year_2027": "",
+      "year_2026": "Sat 5-Dec",
+      "year_2025": "",
+      "year_2024": "",
+      "year_2023": ""
+    },
+    {
       "id": 677,
       "name": "Alergare in Dealu Mare",
       "location": "Urlați",
       "county": "PH",
       "year_2027": "",
       "year_2026": "Sat 3-Oct",
+      "year_2025": "",
+      "year_2024": "",
+      "year_2023": ""
+    },
+    {
+      "id": 704,
+      "name": "Alergare în tricolor la Iași",
+      "location": "Iași",
+      "county": "IS",
+      "year_2027": "",
+      "year_2026": "Tue 1-Dec",
+      "year_2025": "",
+      "year_2024": "",
+      "year_2023": ""
+    },
+    {
+      "id": 708,
+      "name": "Alergare la sfarsit de an",
+      "location": "Borzont",
+      "county": "HR",
+      "year_2027": "",
+      "year_2026": "Sun 20-Dec",
       "year_2025": "",
       "year_2024": "",
       "year_2023": ""
@@ -1834,6 +1867,17 @@
       "year_2023": ""
     },
     {
+      "id": 706,
+      "name": "Cross 1 Decembrie - Târgoviște",
+      "location": "Târgoviște",
+      "county": "DB",
+      "year_2027": "",
+      "year_2026": "Tue 1-Dec",
+      "year_2025": "",
+      "year_2024": "",
+      "year_2023": ""
+    },
+    {
       "id": 626,
       "name": "Cross Duathlon Cernica",
       "location": "Cernica",
@@ -2334,7 +2378,7 @@
       "location": "Lugoj",
       "county": "TM",
       "year_2027": "",
-      "year_2026": "",
+      "year_2026": "Sat 7-Nov",
       "year_2025": "",
       "year_2024": "",
       "year_2023": "Sat 18-Nov"
@@ -2583,11 +2627,11 @@
     },
     {
       "id": 413,
-      "name": "Crosul Libertatii Cugir",
+      "name": "Crosul Libertății Cugir",
       "location": "Cugir",
       "county": "AB",
       "year_2027": "",
-      "year_2026": "",
+      "year_2026": "Sat 19-Dec",
       "year_2025": "Sat 20-Dec",
       "year_2024": "",
       "year_2023": ""
@@ -3457,6 +3501,17 @@
       "county": "IS",
       "year_2027": "",
       "year_2026": "Sat 3-Oct",
+      "year_2025": "",
+      "year_2024": "",
+      "year_2023": ""
+    },
+    {
+      "id": 703,
+      "name": "Cursa Viselor",
+      "location": "Oțelu Roșu",
+      "county": "CS",
+      "year_2027": "",
+      "year_2026": "Sun 1-Nov",
       "year_2025": "",
       "year_2024": "",
       "year_2023": ""
@@ -5937,6 +5992,17 @@
       "year_2023": "Sun 17-Dec"
     },
     {
+      "id": 709,
+      "name": "Santa Run Brăila",
+      "location": "Brăila",
+      "county": "BR",
+      "year_2027": "",
+      "year_2026": "Sun 20-Dec",
+      "year_2025": "",
+      "year_2024": "",
+      "year_2023": ""
+    },
+    {
       "id": 185,
       "name": "Sălciua Trail Run",
       "location": "Sălciua",
@@ -7708,6 +7774,17 @@
       "year_2023": ""
     },
     {
+      "id": 705,
+      "name": "Ziua națională în alergare - Șiria",
+      "location": "Șiria",
+      "county": "AR",
+      "year_2027": "",
+      "year_2026": "Tue 1-Dec",
+      "year_2025": "",
+      "year_2024": "",
+      "year_2023": ""
+    },
+    {
       "id": 191,
       "name": "Zmeu X-Fest",
       "location": "Câmpulung Moldovenesc",
@@ -7930,6 +8007,15 @@
       "year_2023": ""
     },
     {
+      "name": "Mandarin Run - Chișinău",
+      "location": "Chișinău",
+      "year_2027": "",
+      "year_2026": "Sun 27-Dec",
+      "year_2025": "",
+      "year_2024": "",
+      "year_2023": ""
+    },
+    {
       "name": "Maraton 100000 de pași",
       "location": "Chișinău",
       "year_2027": "",
@@ -8106,6 +8192,14 @@
       "year_2027": "Sun 31-Oct",
       "year_2026": "Sun 25-Oct",
       "year_2025": "Sun 26-Oct",
+      "year_2024": "",
+      "year_2023": ""
+    },
+    {
+      "name": "Eveniment de Alergare Caritabilă Fitness Tribe",
+      "year_2027": "",
+      "year_2026": "Tue 1-Dec",
+      "year_2025": "",
       "year_2024": "",
       "year_2023": ""
     },

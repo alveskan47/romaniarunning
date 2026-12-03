@@ -14092,7 +14092,7 @@
     },
     {
       "id": 413,
-      "name": "Crosul Libertatii Cugir",
+      "name": "Crosul Libertății Cugir",
       "location": "Cugir",
       "county": "AB",
       "type": "road",
@@ -14102,6 +14102,12 @@
       "link": "",
       "link_fb": "",
       "editions": [
+        {
+          "year": 2026,
+          "month": 12,
+          "day": 19,
+          "event_link": "https://racetime.ro/events/202/register"
+        },
         {
           "year": 2025,
           "month": 12,
@@ -16928,7 +16934,7 @@
           "year": 2026,
           "month": 12,
           "day": 4,
-          "event_link": "https://www.facebook.com/events/1290374929773293/"
+          "event_link": "https://www.facebook.com/events/1112615418316856"
         },
         {
           "year": 2025,
@@ -17980,6 +17986,12 @@
       "link": "",
       "link_fb": "",
       "editions": [
+        {
+          "year": 2026,
+          "month": 11,
+          "day": 7,
+          "event_link": "https://www.facebook.com/ClubulSportivScolarLugoj/posts/crosul-dealul-viilor-2026-edi%C8%9Bia-a-53-a-alerg%C4%83m-%C3%AEmpreun%C4%83-pentru-s%C4%83n%C4%83tate-dragi-i/1635239535070811/"
+        },
         {
           "year": 2023,
           "month": 11,
@@ -20939,6 +20951,165 @@
       ],
       "lat": 45.5436,
       "lon": 26.1167
+    },
+    {
+      "id": 703,
+      "name": "Cursa Viselor",
+      "location": "Oțelu Roșu",
+      "county": "CS",
+      "type": "road",
+      "distances": [
+        "⚠ only children"
+      ],
+      "link": "",
+      "link_fb": "",
+      "editions": [
+        {
+          "year": 2026,
+          "month": 11,
+          "day": 1,
+          "event_link": "https://liniadesosire.ro/events/cursa-viselor-2026/"
+        }
+      ],
+      "lat": 45.5333,
+      "lon": 22.3667
+    },
+    {
+      "id": 704,
+      "name": "Alergare în tricolor la Iași",
+      "location": "Iași",
+      "county": "IS",
+      "type": "road",
+      "distances": [
+        "11km",
+        "6km"
+      ],
+      "link": "",
+      "link_fb": "",
+      "editions": [
+        {
+          "year": 2026,
+          "month": 12,
+          "day": 1,
+          "event_link": "https://www.facebook.com/events/991148234054636"
+        }
+      ],
+      "lat": 47.1574405088454,
+      "lon": 27.58696065379542
+    },
+    {
+      "id": 705,
+      "name": "Ziua națională în alergare - Șiria",
+      "location": "Șiria",
+      "county": "AR",
+      "type": "road",
+      "distances": [
+        "11km(725m↑)"
+      ],
+      "link": "",
+      "link_fb": "",
+      "editions": [
+        {
+          "year": 2026,
+          "month": 12,
+          "day": 1,
+          "event_link": "https://www.facebook.com/events/4691573471126909"
+        }
+      ],
+      "lat": 46.2667,
+      "lon": 21.6333
+    },
+    {
+      "id": 706,
+      "name": "Cross 1 Decembrie - Târgoviște",
+      "location": "Târgoviște",
+      "county": "DB",
+      "type": "road",
+      "distances": [
+        "-"
+      ],
+      "link": "",
+      "link_fb": "",
+      "editions": [
+        {
+          "year": 2026,
+          "month": 12,
+          "day": 1,
+          "event_link": "https://www.facebook.com/events/1044145118717796"
+        }
+      ],
+      "lat": 44.925,
+      "lon": 25.4569
+    },
+    {
+      "id": 707,
+      "name": "Alergare comunitară de Moș Nicolae",
+      "location": "Miercurea Ciuc",
+      "county": "HR",
+      "type": "road",
+      "distances": [
+        "10km",
+        "5km"
+      ],
+      "link": "",
+      "link_fb": "",
+      "editions": [
+        {
+          "year": 2026,
+          "month": 12,
+          "day": 5,
+          "event_link": "https://www.facebook.com/events/s/running-festival-kozossegi-mik/1471695617626758/"
+        }
+      ],
+      "lat": 46.3667,
+      "lon": 25.8
+    },
+    {
+      "id": 708,
+      "name": "Alergare la sfarsit de an",
+      "location": "Borzont",
+      "county": "HR",
+      "type": "road",
+      "distances": [
+        "26km(600m↑)",
+        "8km(400m↑)"
+      ],
+      "link": "",
+      "link_fb": "",
+      "editions": [
+        {
+          "year": 2026,
+          "month": 12,
+          "day": 20,
+          "event_link": "https://www.facebook.com/events/s/evzaro-futas-a-bucsin-tetore/1192521973301695/"
+        }
+      ],
+      "lat": 46.6954,
+      "lon": 25.4522
+    },
+    {
+      "id": 709,
+      "name": "Santa Run Brăila",
+      "location": "Brăila",
+      "county": "BR",
+      "type": "road",
+      "distances": [
+        "9km",
+        "6km",
+        "3km"
+      ],
+      "link": "",
+      "link_fb": "",
+      "editions": [
+        {
+          "year": 2026,
+          "month": 12,
+          "day": 20,
+          "event_link": "https://www.facebook.com/events/29502554742694100"
+        }
+      ],
+      "lat": 45.2692,
+      "lon": 27.9575
     }
   ],
   "running_competitions_no_statistics": [
@@ -22203,6 +22374,49 @@
           "month": 11,
           "day": 14,
           "event_link": "https://www.facebook.com/photo/?fbid=1755298249930165&set=a.532822295511106"
+        }
+      ],
+      "lat": 47.0106,
+      "lon": 28.8638
+    },
+    {
+      "id": 0,
+      "name": "Eveniment de Alergare Caritabilă Fitness Tribe",
+      "location": "-",
+      "county": "-",
+      "type": "virtual",
+      "distances": [
+        "-"
+      ],
+      "link": "",
+      "link_fb": "",
+      "editions": [
+        {
+          "year": 2026,
+          "month": 12,
+          "day": 1,
+          "event_link": "https://www.facebook.com/events/1680700437184557"
+        }
+      ]
+    },
+    {
+      "id": 0,
+      "name": "Mandarin Run - Chișinău",
+      "location": "Chișinău",
+      "location_details": "Republica Moldova",
+      "county": "MDA*",
+      "type": "trail",
+      "distances": [
+        "-"
+      ],
+      "link": "",
+      "link_fb": "",
+      "editions": [
+        {
+          "year": 2026,
+          "month": 12,
+          "day": 27,
+          "event_link": "https://sporter.md/ro/events/Antrenamente/100799/mandarin-run-27122026"
         }
       ],
       "lat": 47.0106,

@@ -244,6 +244,24 @@
       ],
       "lat": 47.1574405088454,
       "lon": 27.58696065379542
+    },
+    {
+      "id": 14,
+      "name": "Cupa Moșului",
+      "location": "Brașov",
+      "county": "BV",
+      "link": "",
+      "link_fb": "",
+      "editions": [
+        {
+          "year": 2026,
+          "month": 12,
+          "day": 5,
+          "event_link": "https://www.facebook.com/events/1463437388497842"
+        }
+      ],
+      "lat": 45.6427,
+      "lon": 25.5887
     }
   ],
   "orienteering_competitions_no_statistics": []
