@@ -66,6 +66,11 @@
       "link_fb": "https://www.facebook.com/primaevadare/",
       "editions": [
         {
+          "year": 2027,
+          "month": 5,
+          "day": 16
+        },
+        {
           "year": 2026,
           "month": 5,
           "day": 16
@@ -264,8 +269,8 @@
           "day": 1
         }
       ],
-      "lat": 45.6427,
-      "lon": 25.5887
+      "lat": 45.5967,
+      "lon": 25.5562
     },
     {
       "id": 15,
@@ -309,6 +314,11 @@
       "link": "https://www.maratonulnordului.ro/MN-MTB.html",
       "link_fb": "https://www.facebook.com/maratonulnordului",
       "editions": [
+        {
+          "year": 2027,
+          "month": 8,
+          "day": 14
+        },
         {
           "year": 2026,
           "month": 8,
@@ -365,6 +375,11 @@
       "link": "https://triadamtb.ro/triada-mtb-cheile-gradistei/",
       "link_fb": "https://www.facebook.com/TriadaMTB/",
       "editions": [
+        {
+          "year": 2027,
+          "month": 5,
+          "day": 29
+        },
         {
           "year": 2026,
           "month": 5,
@@ -755,8 +770,8 @@
           "day": 19
         }
       ],
-      "lat": 46.5167,
-      "lon": 23.5667
+      "lat": 46.5779,
+      "lon": 23.4629
     },
     {
       "id": 43,
@@ -1213,8 +1228,8 @@
           "event_link": "https://www.facebook.com/events/1387259170002565/"
         }
       ],
-      "lat": 47.6667,
-      "lon": 23.6833
+      "lat": 47.6616,
+      "lon": 23.6922
     },
     {
       "id": 69,
@@ -1469,8 +1484,8 @@
           "event_link": "https://www.facebook.com/events/1377650004547843"
         }
       ],
-      "lat": 45.1767,
-      "lon": 28.8022
+      "lat": 45.1867,
+      "lon": 28.7995
     },
     {
       "id": 83,

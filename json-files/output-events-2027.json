@@ -18,6 +18,26 @@
     "sport": "running"
   },
   {
+    "name": "Christmas Trail Go",
+    "location": "Bender",
+    "location_details": "Republica Moldova",
+    "display_date": "Sun 03-Jan-2027",
+    "county": "MDA*",
+    "type": "trail",
+    "distances": [
+      "-"
+    ],
+    "link": "https://www.facebook.com/events/1464338902519522/",
+    "link_fb": "",
+    "id": 0,
+    "year": 2027,
+    "month": 1,
+    "day": 3,
+    "lat": 46.8228,
+    "lon": 29.4714,
+    "sport": "running"
+  },
+  {
     "name": "Oradea City Trail",
     "location": "Oradea",
     "location_details": "",
@@ -40,6 +60,24 @@
     "sport": "running"
   },
   {
+    "name": "Ski & Snowboard 4 x Cross",
+    "location": "Păltiniș",
+    "location_details": "",
+    "display_date": "Sat 16-Jan-2027",
+    "county": "SB",
+    "type": "",
+    "distances": [],
+    "link": "https://www.facebook.com/events/1131046282673008",
+    "link_fb": "",
+    "id": 5,
+    "year": 2027,
+    "month": 1,
+    "day": 16,
+    "lat": 45.55,
+    "lon": 23.9667,
+    "sport": "skiing"
+  },
+  {
     "name": "Făget Winter Race",
     "location": "Cluj-Napoca",
     "location_details": "Pădurea Făget",
@@ -57,8 +95,8 @@
     "year": 2027,
     "month": 1,
     "day": 23,
-    "lat": 46.7686678405,
-    "lon": 23.5717152975,
+    "lat": 46.75,
+    "lon": 23.5333,
     "sport": "running"
   },
   {
@@ -78,8 +116,8 @@
     "year": 2027,
     "month": 1,
     "day": 30,
-    "lat": 44.4223231273,
-    "lon": 26.1548381031,
+    "lat": 44.4369,
+    "lon": 26.0475,
     "sport": "running"
   },
   {
@@ -117,8 +155,8 @@
     "year": 2027,
     "month": 2,
     "day": 6,
-    "lat": 46.7686678405,
-    "lon": 23.5717052975,
+    "lat": 46.75,
+    "lon": 23.5333,
     "sport": "running"
   },
   {
@@ -222,6 +260,27 @@
     "day": 28,
     "lat": 47.0106,
     "lon": 28.8638,
+    "sport": "running"
+  },
+  {
+    "name": "Crosul Divelor",
+    "location": "Cluj-Napoca",
+    "location_details": "",
+    "display_date": "Sat 06-Mar-2027",
+    "county": "CJ",
+    "type": "road",
+    "distances": [
+      "6km(⚠ only women)",
+      "2km(⚠ only women)"
+    ],
+    "link": "https://runnersclub.ro/crosul-divelor/",
+    "link_fb": "https://www.facebook.com/RunnersClubRomania/",
+    "id": 102,
+    "year": 2027,
+    "month": 3,
+    "day": 6,
+    "lat": 46.7686678405,
+    "lon": 23.5717352975,
     "sport": "running"
   },
   {
@@ -415,8 +474,8 @@
     "year": 2027,
     "month": 3,
     "day": 28,
-    "lat": 44.4223231273,
-    "lon": 26.1548481031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -458,8 +517,8 @@
     "year": 2027,
     "month": 4,
     "day": 3,
-    "lat": 44.4223231273,
-    "lon": 26.1548281031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -631,8 +690,8 @@
     "year": 2027,
     "month": 4,
     "day": 11,
-    "lat": 44.4223231273,
-    "lon": 26.1548781031,
+    "lat": 44.5083,
+    "lon": 26.0833,
     "sport": "running"
   },
   {
@@ -776,8 +835,8 @@
     "year": 2027,
     "month": 4,
     "day": 17,
-    "lat": 44.4223331273,
-    "lon": 26.1548481031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -928,6 +987,29 @@
     "sport": "running"
   },
   {
+    "name": "Zaga Zaga Escape Run",
+    "location": "Garoafa (VN)",
+    "location_details": "Resort Zaga Zaga",
+    "display_date": "Sat 24-Apr-2027",
+    "county": "VN",
+    "type": "trail",
+    "distances": [
+      "21km",
+      "10km",
+      "5km",
+      "2km"
+    ],
+    "link": "https://velopower.ro/",
+    "link_fb": "https://www.facebook.com/vprro/",
+    "id": 432,
+    "year": 2027,
+    "month": 4,
+    "day": 24,
+    "lat": 45.7667,
+    "lon": 27.2167,
+    "sport": "running"
+  },
+  {
     "name": "Festivalul Sporturilor București (primavara)",
     "location": "București",
     "location_details": "Pădurea Băneasa",
@@ -1022,8 +1104,8 @@
     "year": 2027,
     "month": 4,
     "day": 25,
-    "lat": 44.4223231273,
-    "lon": 26.1548581031,
+    "lat": 44.5083,
+    "lon": 26.0833,
     "sport": "running"
   },
   {
@@ -1044,8 +1126,8 @@
     "year": 2027,
     "month": 4,
     "day": 25,
-    "lat": 44.4223331273,
-    "lon": 26.1548281031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -1244,6 +1326,27 @@
     "sport": "running"
   },
   {
+    "name": "Mureș Half Marathon",
+    "location": "Târgu Mureș",
+    "location_details": "",
+    "display_date": "Sun 09-May-2027",
+    "county": "MS",
+    "type": "road",
+    "distances": [
+      "21km",
+      "10km"
+    ],
+    "link": "https://muresrunners.ro/",
+    "link_fb": "https://www.facebook.com/MuresRunners",
+    "id": 25,
+    "year": 2027,
+    "month": 5,
+    "day": 9,
+    "lat": 46.54169,
+    "lon": 24.55829,
+    "sport": "running"
+  },
+  {
     "name": "Wings for Life World Run",
     "location": "-",
     "location_details": "",
@@ -1299,6 +1402,27 @@
     "day": 15,
     "lat": 46.7686778405,
     "lon": 23.5716852975,
+    "sport": "running"
+  },
+  {
+    "name": "EcoRun Moieciu",
+    "location": "Moieciu de Sus",
+    "location_details": "",
+    "display_date": "Sat 15-May-2027",
+    "county": "BV",
+    "type": "trail",
+    "distances": [
+      "42km(2400m↑)",
+      "14km(600m↑)"
+    ],
+    "link": "https://ecorun.ro/",
+    "link_fb": "https://www.facebook.com/EcoRunMoieciu/",
+    "id": 143,
+    "year": 2027,
+    "month": 5,
+    "day": 15,
+    "lat": 45.4833,
+    "lon": 25.3167,
     "sport": "running"
   },
   {
@@ -1364,6 +1488,24 @@
     "lat": 47.649995,
     "lon": 26.250005,
     "sport": "running"
+  },
+  {
+    "name": "Prima Evadare",
+    "location": "București",
+    "location_details": "",
+    "display_date": "Sun 16-May-2027",
+    "county": "B",
+    "type": "",
+    "distances": [],
+    "link": "https://primaevadare.ro/",
+    "link_fb": "https://www.facebook.com/primaevadare/",
+    "id": 4,
+    "year": 2027,
+    "month": 5,
+    "day": 16,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
+    "sport": "cycling"
   },
   {
     "name": "Semimaraton Timotion",
@@ -1590,6 +1732,24 @@
     "lat": 47.55,
     "lon": 25.4167,
     "sport": "running"
+  },
+  {
+    "name": "Triada MTB Cheile Grădiștei",
+    "location": "Cheile Grădiștei",
+    "location_details": "",
+    "display_date": "Sat 29-May-2027",
+    "county": "BV",
+    "type": "",
+    "distances": [],
+    "link": "https://triadamtb.ro/triada-mtb-cheile-gradistei/",
+    "link_fb": "https://www.facebook.com/TriadaMTB/",
+    "id": 20,
+    "year": 2027,
+    "month": 5,
+    "day": 29,
+    "lat": 45.5667,
+    "lon": 25.3167,
+    "sport": "cycling"
   },
   {
     "name": "Transylvania 100",
@@ -1836,8 +1996,8 @@
     "year": 2027,
     "month": 6,
     "day": 5,
-    "lat": 46.7686678405,
-    "lon": 23.5716952975,
+    "lat": 46.5167,
+    "lon": 23.5667,
     "sport": "running"
   },
   {
@@ -2195,8 +2355,8 @@
     "year": 2027,
     "month": 6,
     "day": 13,
-    "lat": 46.7686678405,
-    "lon": 23.5717252975,
+    "lat": 46.7583,
+    "lon": 23.5862,
     "sport": "running"
   },
   {
@@ -2699,6 +2859,27 @@
     "sport": "running"
   },
   {
+    "name": "Corcova Fest",
+    "location": "Corcova",
+    "location_details": "",
+    "display_date": "Sat 24-Jul-2027",
+    "county": "MH",
+    "type": "trail",
+    "distances": [
+      "16km(400m↑)",
+      "6km(195m↑)"
+    ],
+    "link": "https://corcovafest.com/",
+    "link_fb": "https://www.facebook.com/CorcovaFest/",
+    "id": 282,
+    "year": 2027,
+    "month": 7,
+    "day": 24,
+    "lat": 44.85,
+    "lon": 22.8167,
+    "sport": "running"
+  },
+  {
     "name": "Cindrel In Alergare",
     "location": "Păltiniș",
     "location_details": "",
@@ -2753,8 +2934,8 @@
     "year": 2027,
     "month": 7,
     "day": 31,
-    "lat": 45.6427,
-    "lon": 25.5887,
+    "lat": 45.5967,
+    "lon": 25.5562,
     "sport": "cycling"
   },
   {
@@ -2799,6 +2980,26 @@
     "sport": "running"
   },
   {
+    "name": "Tura Licuricilor",
+    "location": "Timișoara",
+    "location_details": "",
+    "display_date": "Sun 01-Aug-2027",
+    "county": "TM",
+    "type": "road",
+    "distances": [
+      "2km"
+    ],
+    "link": "https://turalicuricilor.ro/",
+    "link_fb": "https://www.facebook.com/Alergotura",
+    "id": 126,
+    "year": 2027,
+    "month": 8,
+    "day": 1,
+    "lat": 45.7538114831,
+    "lon": 21.2259904857,
+    "sport": "running"
+  },
+  {
     "name": "Sibiu Triatlon Challenge",
     "location": "Sibiu",
     "location_details": "",
@@ -2835,6 +3036,24 @@
     "lat": 45.0167,
     "lon": 27.0833,
     "sport": "running"
+  },
+  {
+    "name": "Maratonul Nordului Darabani",
+    "location": "Darabani",
+    "location_details": "",
+    "display_date": "Sat 14-Aug-2027",
+    "county": "BT",
+    "type": "",
+    "distances": [],
+    "link": "https://www.maratonulnordului.ro/MN-MTB.html",
+    "link_fb": "https://www.facebook.com/maratonulnordului",
+    "id": 17,
+    "year": 2027,
+    "month": 8,
+    "day": 14,
+    "lat": 48.1833,
+    "lon": 26.5833,
+    "sport": "cycling"
   },
   {
     "name": "Făgăraș Rocks",
@@ -2885,6 +3104,28 @@
     "sport": "running"
   },
   {
+    "name": "Maratonul Nordului - Teioasa Trail",
+    "location": "Darabani",
+    "location_details": "Pădurea Teioasa",
+    "display_date": "Sun 15-Aug-2027",
+    "county": "BT",
+    "type": "trail",
+    "distances": [
+      "21km",
+      "12km",
+      "6km"
+    ],
+    "link": "https://www.maratonulnordului.ro/MN-trail.html",
+    "link_fb": "https://www.facebook.com/maratonulnordului",
+    "id": 75,
+    "year": 2027,
+    "month": 8,
+    "day": 15,
+    "lat": 48.1833,
+    "lon": 26.5833,
+    "sport": "running"
+  },
+  {
     "name": "GLS Night Cross Challenge Sibiu",
     "location": "Sibiu",
     "location_details": "Muzeul Astra",
@@ -2925,6 +3166,26 @@
     "day": 21,
     "lat": 47,
     "lon": 24.783295,
+    "sport": "running"
+  },
+  {
+    "name": "Underdogs - The Backyard Ultra",
+    "location": "Brebu",
+    "location_details": "",
+    "display_date": "Fri 27-Aug-2027",
+    "county": "PH",
+    "type": "trail",
+    "distances": [
+      "6.8km&170m↑/lap"
+    ],
+    "link": "https://www.facebook.com/underdogbackyardultra",
+    "link_fb": "https://www.facebook.com/underdogbackyardultra",
+    "id": 128,
+    "year": 2027,
+    "month": 8,
+    "day": 27,
+    "lat": 45.1167,
+    "lon": 25.85,
     "sport": "running"
   },
   {
@@ -3079,6 +3340,27 @@
     "sport": "running"
   },
   {
+    "name": "Pe-un picior de Plai",
+    "location": "Dumbrăvița",
+    "location_details": "",
+    "display_date": "Sun 12-Sep-2027",
+    "county": "TM",
+    "type": "trail",
+    "distances": [
+      "15km",
+      "7.5km"
+    ],
+    "link": "https://alerglaplai.ro/",
+    "link_fb": "https://www.facebook.com/Alergotura",
+    "id": 130,
+    "year": 2027,
+    "month": 9,
+    "day": 12,
+    "lat": 45.8,
+    "lon": 21.299995,
+    "sport": "running"
+  },
+  {
     "name": "Running Festival Csikszereda",
     "location": "Miercurea Ciuc",
     "location_details": "",
@@ -3127,9 +3409,9 @@
     "sport": "running"
   },
   {
-    "name": "Gusterita Trail Run",
+    "name": "Gușterița Trail Run",
     "location": "Sibiu",
-    "location_details": "Pădurea Gusterita",
+    "location_details": "Pădurea Gușterița",
     "display_date": "Sat 18-Sep-2027",
     "county": "SB",
     "type": "trail",
@@ -3145,8 +3427,8 @@
     "year": 2027,
     "month": 9,
     "day": 18,
-    "lat": 45.8167,
-    "lon": 24.1833,
+    "lat": 45.7975,
+    "lon": 24.1508,
     "sport": "running"
   },
   {
@@ -3170,6 +3452,26 @@
     "day": 18,
     "lat": 45.300005,
     "lon": 21.883295,
+    "sport": "running"
+  },
+  {
+    "name": "Oltenia Ultra Trail",
+    "location": "Craiova",
+    "location_details": "",
+    "display_date": "Sat 18-Sep-2027",
+    "county": "DJ",
+    "type": "trail",
+    "distances": [
+      "150km"
+    ],
+    "link": "https://www.facebook.com/profile.php?id=61589628072369",
+    "link_fb": "https://www.facebook.com/profile.php?id=61589628072369",
+    "id": 606,
+    "year": 2027,
+    "month": 9,
+    "day": 18,
+    "lat": 44.3167,
+    "lon": 23.8,
     "sport": "running"
   },
   {
@@ -3249,8 +3551,8 @@
     "year": 2027,
     "month": 9,
     "day": 19,
-    "lat": 44.4223231273,
-    "lon": 26.1548681031,
+    "lat": 44.5083,
+    "lon": 26.0833,
     "sport": "running"
   },
   {
@@ -3296,6 +3598,28 @@
     "sport": "running"
   },
   {
+    "name": "Porolissum Trail",
+    "location": "Moigrad",
+    "location_details": "",
+    "display_date": "Sat 25-Sep-2027",
+    "county": "SJ",
+    "type": "trail",
+    "distances": [
+      "23km(800m↑)",
+      "11km(350m↑)",
+      "1.6km"
+    ],
+    "link": "https://porolissumtrail.ro/",
+    "link_fb": "https://www.facebook.com/profile.php?id=100093972856046",
+    "id": 97,
+    "year": 2027,
+    "month": 9,
+    "day": 25,
+    "lat": 47.2,
+    "lon": 23.0833,
+    "sport": "running"
+  },
+  {
     "name": "Danube Trail",
     "location": "Oltenița",
     "location_details": "",
@@ -3316,6 +3640,28 @@
     "sport": "running"
   },
   {
+    "name": "Opinca Trail - Holod Experience",
+    "location": "Holod",
+    "location_details": "",
+    "display_date": "Sat 25-Sep-2027",
+    "county": "BH",
+    "type": "trail",
+    "distances": [
+      "22km",
+      "16.5km",
+      "10.5km"
+    ],
+    "link": "https://oradearunningculture.ro/evenimente/opinca-trail-holod-experience",
+    "link_fb": "https://www.facebook.com/oradearunningculture2023",
+    "id": 605,
+    "year": 2027,
+    "month": 9,
+    "day": 25,
+    "lat": 46.7906,
+    "lon": 22.1275,
+    "sport": "running"
+  },
+  {
     "name": "Crosul Arenelor",
     "location": "București",
     "location_details": "Stadionul Arcul de Triumf",
@@ -3333,8 +3679,8 @@
     "year": 2027,
     "month": 9,
     "day": 26,
-    "lat": 44.4223331273,
-    "lon": 26.1548381031,
+    "lat": 44.4614,
+    "lon": 26.0725,
     "sport": "running"
   },
   {
@@ -3397,6 +3743,29 @@
     "day": 2,
     "lat": 45.6427,
     "lon": 25.588685,
+    "sport": "running"
+  },
+  {
+    "name": "Harvest Run",
+    "location": "Vladimirescu (AR)",
+    "location_details": "",
+    "display_date": "Sat 02-Oct-2027",
+    "county": "AR",
+    "type": "road",
+    "distances": [
+      "21km",
+      "10km",
+      "5km",
+      "2km"
+    ],
+    "link": "https://harvestrun.ro/",
+    "link_fb": "https://www.facebook.com/profile.php?id=61556625965213",
+    "id": 354,
+    "year": 2027,
+    "month": 10,
+    "day": 2,
+    "lat": 46.1833,
+    "lon": 21.4,
     "sport": "running"
   },
   {
@@ -3467,6 +3836,95 @@
     "sport": "running"
   },
   {
+    "name": "Azuga Trail Race",
+    "location": "Azuga",
+    "location_details": "",
+    "display_date": "Sat 16-Oct-2027",
+    "county": "PH",
+    "type": "trail",
+    "distances": [
+      "31km(2190m↑)",
+      "20km(1330m↑)",
+      "13km(920m↑)",
+      "2km(550m↑) night"
+    ],
+    "link": "https://azuga.trailrace.ro/",
+    "link_fb": "https://www.facebook.com/AzugaTrailRace/",
+    "id": 307,
+    "year": 2027,
+    "month": 10,
+    "day": 16,
+    "lat": 45.4333,
+    "lon": 25.55,
+    "sport": "running"
+  },
+  {
+    "name": "Brașov Marathon Night Challenge",
+    "location": "Brașov",
+    "location_details": "",
+    "display_date": "Fri 22-Oct-2027",
+    "county": "BV",
+    "type": "trail",
+    "distances": [
+      "7.5km(360m↑)"
+    ],
+    "link": "https://www.brasovmarathon.ro/night-challenge/",
+    "link_fb": "https://www.facebook.com/brasovmarathon/",
+    "id": 378,
+    "year": 2027,
+    "month": 10,
+    "day": 22,
+    "lat": 45.6427,
+    "lon": 25.588695,
+    "sport": "running"
+  },
+  {
+    "name": "Semimaraton Alergarea de Sâmbătă Călărași",
+    "location": "Călărași",
+    "location_details": "",
+    "display_date": "Sat 23-Oct-2027",
+    "county": "CL",
+    "type": "road",
+    "distances": [
+      "21km",
+      "10km",
+      "5km",
+      "3km"
+    ],
+    "link": "https://alergareadesambata.ro/",
+    "link_fb": "https://www.facebook.com/alergareadesambata",
+    "id": 135,
+    "year": 2027,
+    "month": 10,
+    "day": 23,
+    "lat": 44.2014,
+    "lon": 27.331695,
+    "sport": "running"
+  },
+  {
+    "name": "Monor Trail Run",
+    "location": "Monor",
+    "location_details": "",
+    "display_date": "Sat 23-Oct-2027",
+    "county": "BN",
+    "type": "trail",
+    "distances": [
+      "23.05km(578m↑)",
+      "10.91km(309m↑)",
+      "6.39km(193m↑)",
+      "1km(32m↑)"
+    ],
+    "link": "https://www.monortrail.run/",
+    "link_fb": "https://www.facebook.com/profile.php?id=61578775119546",
+    "id": 380,
+    "year": 2027,
+    "month": 10,
+    "day": 23,
+    "lat": 47.0333,
+    "lon": 24.5167,
+    "sport": "running"
+  },
+  {
     "name": "Timișoara City Marathon",
     "location": "Timișoara",
     "location_details": "",
@@ -3508,8 +3966,8 @@
     "year": 2027,
     "month": 10,
     "day": 31,
-    "lat": 44.4223331273,
-    "lon": 26.1548181031,
+    "lat": 44.5083,
+    "lon": 26.0833,
     "sport": "running"
   },
   {
@@ -3569,8 +4027,8 @@
     "year": 2027,
     "month": 11,
     "day": 7,
-    "lat": 44.4223331273,
-    "lon": 26.1548681031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -3591,8 +4049,8 @@
     "year": 2027,
     "month": 12,
     "day": 1,
-    "lat": 44.4223231273,
-    "lon": 26.1548181031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -3614,8 +4072,8 @@
     "year": 2027,
     "month": 12,
     "day": 1,
-    "lat": 44.4273690467,
-    "lon": 26.0924082546,
+    "lat": 46.76869284049895,
+    "lon": 23.5717102974638,
     "sport": "running"
   }
 ]

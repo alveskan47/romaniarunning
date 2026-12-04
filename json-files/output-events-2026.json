@@ -15,8 +15,8 @@
     "year": 2026,
     "month": 1,
     "day": 1,
-    "lat": 44.4223331273,
-    "lon": 26.1548781031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -75,8 +75,8 @@
     "year": 2026,
     "month": 1,
     "day": 24,
-    "lat": 46.7686678405,
-    "lon": 23.5717152975,
+    "lat": 46.75,
+    "lon": 23.5333,
     "sport": "running"
   },
   {
@@ -117,8 +117,8 @@
     "year": 2026,
     "month": 1,
     "day": 31,
-    "lat": 44.4223231273,
-    "lon": 26.1548381031,
+    "lat": 44.4369,
+    "lon": 26.0475,
     "sport": "running"
   },
   {
@@ -194,8 +194,8 @@
     "year": 2026,
     "month": 2,
     "day": 7,
-    "lat": 46.7686678405,
-    "lon": 23.5717052975,
+    "lat": 46.75,
+    "lon": 23.5333,
     "sport": "running"
   },
   {
@@ -254,8 +254,8 @@
     "year": 2026,
     "month": 2,
     "day": 7,
-    "lat": 45.6427,
-    "lon": 25.5887,
+    "lat": 45.5967,
+    "lon": 25.5562,
     "sport": "skiing"
   },
   {
@@ -502,8 +502,8 @@
     "year": 2026,
     "month": 3,
     "day": 8,
-    "lat": 44.4223431273,
-    "lon": 26.1548181031,
+    "lat": 44.4138,
+    "lon": 26.1569,
     "sport": "running"
   },
   {
@@ -582,8 +582,8 @@
     "year": 2026,
     "month": 3,
     "day": 8,
-    "lat": 46.7686878405,
-    "lon": 23.5717152975,
+    "lat": 46.7697,
+    "lon": 23.5883,
     "sport": "running"
   },
   {
@@ -662,8 +662,8 @@
     "year": 2026,
     "month": 3,
     "day": 8,
-    "lat": 47.0559509149,
-    "lon": 21.9395266774,
+    "lat": 47.05,
+    "lon": 21.9333,
     "sport": "running"
   },
   {
@@ -740,8 +740,8 @@
     "year": 2026,
     "month": 3,
     "day": 8,
-    "lat": 45.35,
-    "lon": 23.4,
+    "lat": 45.329,
+    "lon": 23.115,
     "sport": "skiing"
   },
   {
@@ -783,8 +783,8 @@
     "year": 2026,
     "month": 3,
     "day": 14,
-    "lat": 44.4223431273,
-    "lon": 26.1548281031,
+    "lat": 44.4138,
+    "lon": 26.1569,
     "sport": "running"
   },
   {
@@ -803,8 +803,8 @@
     "year": 2026,
     "month": 3,
     "day": 14,
-    "lat": 44.4223731273,
-    "lon": 26.1548181031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -997,8 +997,8 @@
     "year": 2026,
     "month": 3,
     "day": 22,
-    "lat": 44.4223231273,
-    "lon": 26.1548481031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -1118,8 +1118,8 @@
     "year": 2026,
     "month": 3,
     "day": 28,
-    "lat": 44.4223731273,
-    "lon": 26.1548281031,
+    "lat": 44.413,
+    "lon": 26.155,
     "sport": "running"
   },
   {
@@ -1200,8 +1200,8 @@
     "year": 2026,
     "month": 3,
     "day": 29,
-    "lat": 44.4223231273,
-    "lon": 26.1548581031,
+    "lat": 44.5083,
+    "lon": 26.0833,
     "sport": "running"
   },
   {
@@ -1301,8 +1301,8 @@
     "year": 2026,
     "month": 4,
     "day": 4,
-    "lat": 44.4223231273,
-    "lon": 26.1548281031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -1410,8 +1410,8 @@
     "year": 2026,
     "month": 4,
     "day": 5,
-    "lat": 44.4223231273,
-    "lon": 26.1548781031,
+    "lat": 44.5083,
+    "lon": 26.0833,
     "sport": "running"
   },
   {
@@ -1755,8 +1755,8 @@
     "year": 2026,
     "month": 4,
     "day": 25,
-    "lat": 44.4223331273,
-    "lon": 26.1548481031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -1776,8 +1776,8 @@
     "year": 2026,
     "month": 4,
     "day": 25,
-    "lat": 44.4223431273,
-    "lon": 26.1548381031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -1820,8 +1820,8 @@
     "year": 2026,
     "month": 4,
     "day": 25,
-    "lat": 46.7686878405,
-    "lon": 23.5717252975,
+    "lat": 46.7667,
+    "lon": 23.6,
     "sport": "running"
   },
   {
@@ -1861,8 +1861,8 @@
     "year": 2026,
     "month": 4,
     "day": 25,
-    "lat": 44.4223731273,
-    "lon": 26.1548481031,
+    "lat": 44.4244,
+    "lon": 26.175,
     "sport": "running"
   },
   {
@@ -1924,8 +1924,8 @@
     "year": 2026,
     "month": 4,
     "day": 26,
-    "lat": 44.4223331273,
-    "lon": 26.1548281031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -2418,8 +2418,8 @@
     "year": 2026,
     "month": 5,
     "day": 9,
-    "lat": 44.4223831273,
-    "lon": 26.1548481031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -3001,8 +3001,8 @@
     "year": 2026,
     "month": 5,
     "day": 17,
-    "lat": 46.7686778405,
-    "lon": 23.5717152975,
+    "lat": 46.7583,
+    "lon": 23.5833,
     "sport": "running"
   },
   {
@@ -3042,8 +3042,8 @@
     "year": 2026,
     "month": 5,
     "day": 17,
-    "lat": 44.4223431273,
-    "lon": 26.1548681031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -3407,8 +3407,8 @@
     "year": 2026,
     "month": 5,
     "day": 23,
-    "lat": 44.4223431273,
-    "lon": 26.1548781031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -3449,8 +3449,8 @@
     "year": 2026,
     "month": 5,
     "day": 23,
-    "lat": 44.4223531273,
-    "lon": 26.1548581031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -3909,8 +3909,8 @@
     "year": 2026,
     "month": 5,
     "day": 30,
-    "lat": 46.7687178405,
-    "lon": 23.5716852975,
+    "lat": 46.75,
+    "lon": 23.5333,
     "sport": "running"
   },
   {
@@ -4131,8 +4131,8 @@
     "year": 2026,
     "month": 6,
     "day": 1,
-    "lat": 44.1598,
-    "lon": 28.6348,
+    "lat": 44.1806,
+    "lon": 28.6292,
     "sport": "running"
   },
   {
@@ -4287,8 +4287,8 @@
     "year": 2026,
     "month": 6,
     "day": 6,
-    "lat": 46.7686678405,
-    "lon": 23.5716952975,
+    "lat": 46.5167,
+    "lon": 23.5667,
     "sport": "running"
   },
   {
@@ -4986,8 +4986,8 @@
     "year": 2026,
     "month": 6,
     "day": 14,
-    "lat": 46.7686678405,
-    "lon": 23.5717252975,
+    "lat": 46.7583,
+    "lon": 23.5862,
     "sport": "running"
   },
   {
@@ -5027,8 +5027,8 @@
     "year": 2026,
     "month": 6,
     "day": 14,
-    "lat": 44.4223531273,
-    "lon": 26.1548481031,
+    "lat": 44.4284,
+    "lon": 26.0965,
     "sport": "running"
   },
   {
@@ -5129,8 +5129,8 @@
     "year": 2026,
     "month": 6,
     "day": 19,
-    "lat": 47.05596091490953,
-    "lon": 21.93951167742133,
+    "lat": 47.0622,
+    "lon": 21.9311,
     "sport": "running"
   },
   {
@@ -5416,6 +5416,24 @@
     "sport": "cycling"
   },
   {
+    "name": "Cupa Politehnica Iași și Cupa Rediu lui Tătar",
+    "location": "Rediu",
+    "location_details": "",
+    "display_date": "Sat 27-Jun-2026",
+    "county": "IS",
+    "type": "",
+    "distances": [],
+    "link": "https://www.facebook.com/events/1927010127962725/",
+    "link_fb": "",
+    "id": 15,
+    "year": 2026,
+    "month": 6,
+    "day": 27,
+    "lat": 47.1167,
+    "lon": 27.5333,
+    "sport": "orienteering"
+  },
+  {
     "name": "Rodnei Sky Race",
     "location": "Borșa",
     "location_details": "",
@@ -5499,8 +5517,8 @@
     "year": 2026,
     "month": 6,
     "day": 27,
-    "lat": 46.7686778405,
-    "lon": 23.5717252975,
+    "lat": 46.75,
+    "lon": 23.55,
     "sport": "running"
   },
   {
@@ -5703,8 +5721,8 @@
     "year": 2026,
     "month": 6,
     "day": 28,
-    "lat": 44.42736904671278,
-    "lon": 26.09240325460678,
+    "lat": 44.4306,
+    "lon": 26.0028,
     "sport": "running"
   },
   {
@@ -6764,8 +6782,8 @@
     "year": 2026,
     "month": 8,
     "day": 1,
-    "lat": 45.6427,
-    "lon": 25.5887,
+    "lat": 45.5967,
+    "lon": 25.5562,
     "sport": "cycling"
   },
   {
@@ -7176,8 +7194,8 @@
     "year": 2026,
     "month": 8,
     "day": 8,
-    "lat": 45.6167,
-    "lon": 25.691,
+    "lat": 45.515,
+    "lon": 25.8446,
     "sport": "orienteering"
   },
   {
@@ -7717,8 +7735,8 @@
     "year": 2026,
     "month": 8,
     "day": 22,
-    "lat": 46.7686978405,
-    "lon": 23.5717152975,
+    "lat": 46.7528,
+    "lon": 23.5347,
     "sport": "running"
   },
   {
@@ -7827,8 +7845,8 @@
     "year": 2026,
     "month": 8,
     "day": 28,
-    "lat": 47.6667,
-    "lon": 23.6833,
+    "lat": 47.6616,
+    "lon": 23.6922,
     "sport": "cycling"
   },
   {
@@ -8465,7 +8483,7 @@
     "location": "Holod",
     "location_details": "",
     "display_date": "Sat 05-Sep-2026",
-    "county": "CS",
+    "county": "BH",
     "type": "trail",
     "distances": [
       "22km",
@@ -8478,8 +8496,8 @@
     "year": 2026,
     "month": 9,
     "day": 5,
-    "lat": 46.785648827799186,
-    "lon": 22.121587596966364,
+    "lat": 46.7906,
+    "lon": 22.1275,
     "sport": "running"
   },
   {
@@ -9228,8 +9246,8 @@
     "year": 2026,
     "month": 9,
     "day": 13,
-    "lat": 44.4223231273,
-    "lon": 26.1548681031,
+    "lat": 44.5083,
+    "lon": 26.0833,
     "sport": "running"
   },
   {
@@ -9416,8 +9434,8 @@
     "year": 2026,
     "month": 9,
     "day": 19,
-    "lat": 46.5167,
-    "lon": 23.5667,
+    "lat": 46.5779,
+    "lon": 23.4629,
     "sport": "cycling"
   },
   {
@@ -9452,8 +9470,8 @@
     "year": 2026,
     "month": 9,
     "day": 19,
-    "lat": 45.1767,
-    "lon": 28.8022,
+    "lat": 45.1867,
+    "lon": 28.7995,
     "sport": "cycling"
   },
   {
@@ -9528,14 +9546,14 @@
     "year": 2026,
     "month": 9,
     "day": 19,
-    "lat": 44.4223331273,
-    "lon": 26.1548581031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
-    "name": "Gusterita Trail Run",
+    "name": "Gușterița Trail Run",
     "location": "Sibiu",
-    "location_details": "Pădurea Gusterita",
+    "location_details": "Pădurea Gușterița",
     "display_date": "Sat 19-Sep-2026",
     "county": "SB",
     "type": "trail",
@@ -9551,8 +9569,8 @@
     "year": 2026,
     "month": 9,
     "day": 19,
-    "lat": 45.8167,
-    "lon": 24.1833,
+    "lat": 45.7975,
+    "lon": 24.1508,
     "sport": "running"
   },
   {
@@ -10129,8 +10147,8 @@
     "year": 2026,
     "month": 9,
     "day": 25,
-    "lat": 46.7167,
-    "lon": 25.5833,
+    "lat": 46.793,
+    "lon": 25.7953,
     "sport": "climbing"
   },
   {
@@ -10402,8 +10420,8 @@
     "year": 2026,
     "month": 9,
     "day": 26,
-    "lat": 44.4223631273,
-    "lon": 26.1548281031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -10694,8 +10712,8 @@
     "year": 2026,
     "month": 9,
     "day": 27,
-    "lat": 44.4223331273,
-    "lon": 26.1548381031,
+    "lat": 44.4614,
+    "lon": 26.0725,
     "sport": "running"
   },
   {
@@ -10935,8 +10953,8 @@
     "year": 2026,
     "month": 10,
     "day": 3,
-    "lat": 46.7686878405,
-    "lon": 23.5716852975,
+    "lat": 46.75,
+    "lon": 23.5833,
     "sport": "running"
   },
   {
@@ -11302,8 +11320,8 @@
     "year": 2026,
     "month": 10,
     "day": 4,
-    "lat": 44.4223631273,
-    "lon": 26.1548481031,
+    "lat": 44.3972,
+    "lon": 26.1347,
     "sport": "running"
   },
   {
@@ -11421,8 +11439,8 @@
     "year": 2026,
     "month": 10,
     "day": 10,
-    "lat": 46.7686978405,
-    "lon": 23.5716952975,
+    "lat": 46.7697,
+    "lon": 23.5883,
     "sport": "running"
   },
   {
@@ -11795,7 +11813,7 @@
     "sport": "running"
   },
   {
-    "name": "Semimaraton Călărași",
+    "name": "Semimaraton Alergarea de Sâmbătă Călărași",
     "location": "Călărași",
     "location_details": "",
     "display_date": "Sat 17-Oct-2026",
@@ -11834,8 +11852,8 @@
     "year": 2026,
     "month": 10,
     "day": 17,
-    "lat": 46.7686878405,
-    "lon": 23.5716952975,
+    "lat": 46.75,
+    "lon": 23.5333,
     "sport": "running"
   },
   {
@@ -12565,8 +12583,8 @@
     "year": 2026,
     "month": 10,
     "day": 25,
-    "lat": 44.4223631273,
-    "lon": 26.1548581031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -12602,8 +12620,8 @@
       "5km",
       "2km"
     ],
-    "link": "https://www.facebook.com/events/1286122036398612",
-    "link_fb": "",
+    "link": "https://velopower.ro/",
+    "link_fb": "https://www.facebook.com/vprro/",
     "id": 432,
     "year": 2026,
     "month": 10,
@@ -12977,8 +12995,8 @@
     "year": 2026,
     "month": 11,
     "day": 1,
-    "lat": 44.4223331273,
-    "lon": 26.1548181031,
+    "lat": 44.5083,
+    "lon": 26.0833,
     "sport": "running"
   },
   {
@@ -13118,8 +13136,8 @@
     "year": 2026,
     "month": 11,
     "day": 7,
-    "lat": 46.7167,
-    "lon": 25.583305,
+    "lat": 46.7936,
+    "lon": 25.7978,
     "sport": "running"
   },
   {
@@ -13326,8 +13344,8 @@
     "year": 2026,
     "month": 11,
     "day": 8,
-    "lat": 44.4223331273,
-    "lon": 26.1548681031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -13483,8 +13501,8 @@
     "year": 2026,
     "month": 11,
     "day": 14,
-    "lat": 44.4223631273,
-    "lon": 26.1548681031,
+    "lat": 44.4636,
+    "lon": 26.0814,
     "sport": "running"
   },
   {
@@ -13565,8 +13583,8 @@
     "year": 2026,
     "month": 11,
     "day": 14,
-    "lat": 46.1833,
-    "lon": 21.316705,
+    "lat": 46.1866,
+    "lon": 21.3123,
     "sport": "running"
   },
   {
@@ -13852,8 +13870,8 @@
     "year": 2026,
     "month": 12,
     "day": 1,
-    "lat": 44.4223231273,
-    "lon": 26.1548181031,
+    "lat": 44.42736904671278,
+    "lon": 26.09240325460678,
     "sport": "running"
   },
   {
@@ -13875,8 +13893,8 @@
     "year": 2026,
     "month": 12,
     "day": 1,
-    "lat": 44.4273690467,
-    "lon": 26.0924082546,
+    "lat": 46.76869284049895,
+    "lon": 23.5717102974638,
     "sport": "running"
   },
   {
@@ -14087,8 +14105,8 @@
     "year": 2026,
     "month": 12,
     "day": 5,
-    "lat": 46.7686878405,
-    "lon": 23.5717052975,
+    "lat": 46.75,
+    "lon": 23.5333,
     "sport": "running"
   },
   {
@@ -14154,6 +14172,24 @@
     "sport": "running"
   },
   {
+    "name": "Cupa Moș Nicolae",
+    "location": "Bistrița",
+    "location_details": "Pădurea Schullerwald",
+    "display_date": "Sun 06-Dec-2026",
+    "county": "BN",
+    "type": "",
+    "distances": [],
+    "link": "https://www.facebook.com/events/s/cupa-mos-nicolae/3338288259706387",
+    "link_fb": "",
+    "id": 16,
+    "year": 2026,
+    "month": 12,
+    "day": 6,
+    "lat": 47.1333,
+    "lon": 24.5,
+    "sport": "orienteering"
+  },
+  {
     "name": "Mediaș Coffee Run - Winter",
     "location": "Mediaș",
     "location_details": "",
@@ -14193,6 +14229,28 @@
     "day": 6,
     "lat": 46.7167,
     "lon": 25.5833,
+    "sport": "running"
+  },
+  {
+    "name": "Coffee Run Brăila – Dar de Moș Nicolae",
+    "location": "Brăila",
+    "location_details": "",
+    "display_date": "Sun 06-Dec-2026",
+    "county": "BR",
+    "type": "road",
+    "distances": [
+      "9km",
+      "6km",
+      "3km"
+    ],
+    "link": "https://www.facebook.com/events/1492959096269375",
+    "link_fb": "",
+    "id": 710,
+    "year": 2026,
+    "month": 12,
+    "day": 6,
+    "lat": 45.2692,
+    "lon": 27.9575,
     "sport": "running"
   },
   {
@@ -14382,6 +14440,26 @@
     "day": 19,
     "lat": 46.566995,
     "lon": 26.914595,
+    "sport": "running"
+  },
+  {
+    "name": "Christmas Run - Galați",
+    "location": "Galați",
+    "location_details": "",
+    "display_date": "Sat 19-Dec-2026",
+    "county": "GL",
+    "type": "road",
+    "distances": [
+      "-"
+    ],
+    "link": "https://www.facebook.com/events/1536761566178518",
+    "link_fb": "",
+    "id": 711,
+    "year": 2026,
+    "month": 12,
+    "day": 19,
+    "lat": 45.4353,
+    "lon": 28.05,
     "sport": "running"
   },
   {

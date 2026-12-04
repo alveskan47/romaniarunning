@@ -37,8 +37,8 @@
           "day": 7
         }
       ],
-      "lat": 45.6427,
-      "lon": 25.5887
+      "lat": 45.5967,
+      "lon": 25.5562
     },
     {
       "id": 3,
@@ -73,8 +73,25 @@
           "day": 8
         }
       ],
-      "lat": 45.35,
-      "lon": 23.4
+      "lat": 45.329,
+      "lon": 23.115
+    },
+    {
+      "id": 5,
+      "name": "Ski & Snowboard 4 x Cross",
+      "location": "Păltiniș",
+      "county": "SB",
+      "link": "https://www.facebook.com/events/1131046282673008",
+      "link_fb": "",
+      "editions": [
+        {
+          "year": 2027,
+          "month": 1,
+          "day": 16
+        }
+      ],
+      "lat": 45.55,
+      "lon": 23.9667
     }
   ],
   "skiing_competitions_no_statistics": []

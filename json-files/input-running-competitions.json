@@ -362,8 +362,8 @@
       ],
       "link": "https://maraton1decembrie.ro/",
       "link_fb": "https://www.facebook.com/eliterunningromania",
-      "lat": 44.4223231273,
-      "lon": 26.1548181031,
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678,
       "editions": [
         {
           "year": 2027,
@@ -406,8 +406,8 @@
       ],
       "link": "https://clujecotrail.com/",
       "link_fb": "https://www.facebook.com/clujecotrailultramarathon/",
-      "lat": 44.4273690467,
-      "lon": 26.0924082546,
+      "lat": 46.76869284049895,
+      "lon": 23.5717102974638,
       "editions": [
         {
           "year": 2027,
@@ -920,8 +920,8 @@
           "day": 27
         }
       ],
-      "lat": 46.7686678405,
-      "lon": 23.5716952975
+      "lat": 46.5167,
+      "lon": 23.5667
     },
     {
       "id": 23,
@@ -1018,6 +1018,11 @@
       "link_fb": "https://www.facebook.com/MuresRunners",
       "editions": [
         {
+          "year": 2027,
+          "month": 5,
+          "day": 9
+        },
+        {
           "year": 2026,
           "month": 5,
           "day": 10
@@ -1081,8 +1086,8 @@
           "day": 8
         }
       ],
-      "lat": 44.4223231273,
-      "lon": 26.1548281031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 27,
@@ -1210,8 +1215,8 @@
           "day": 4
         }
       ],
-      "lat": 46.7686678405,
-      "lon": 23.5717052975
+      "lat": 46.75,
+      "lon": 23.5333
     },
     {
       "id": 30,
@@ -1286,8 +1291,8 @@
           "day": 28
         }
       ],
-      "lat": 44.4223231273,
-      "lon": 26.1548381031
+      "lat": 44.4369,
+      "lon": 26.0475
     },
     {
       "id": 32,
@@ -1325,8 +1330,8 @@
           "day": 21
         }
       ],
-      "lat": 46.7686678405,
-      "lon": 23.5717152975
+      "lat": 46.75,
+      "lon": 23.5333
     },
     {
       "id": 33,
@@ -1680,8 +1685,8 @@
           "day": 1
         }
       ],
-      "lat": 44.4223231273,
-      "lon": 26.1548481031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 42,
@@ -1793,8 +1798,8 @@
           "day": 30
         }
       ],
-      "lat": 44.4223231273,
-      "lon": 26.1548581031
+      "lat": 44.5083,
+      "lon": 26.0833
     },
     {
       "id": 45,
@@ -1837,8 +1842,8 @@
           "day": 17
         }
       ],
-      "lat": 44.4223231273,
-      "lon": 26.1548681031
+      "lat": 44.5083,
+      "lon": 26.0833
     },
     {
       "id": 46,
@@ -2056,8 +2061,8 @@
           "day": 2
         }
       ],
-      "lat": 44.4223231273,
-      "lon": 26.1548781031
+      "lat": 44.5083,
+      "lon": 26.0833
     },
     {
       "id": 50,
@@ -2101,8 +2106,8 @@
           "day": 29
         }
       ],
-      "lat": 44.4223331273,
-      "lon": 26.1548181031
+      "lat": 44.5083,
+      "lon": 26.0833
     },
     {
       "id": 51,
@@ -2355,8 +2360,8 @@
           "day": 23
         }
       ],
-      "lat": 44.4223331273,
-      "lon": 26.1548281031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 57,
@@ -3120,6 +3125,11 @@
       "link_fb": "https://www.facebook.com/maratonulnordului",
       "editions": [
         {
+          "year": 2027,
+          "month": 8,
+          "day": 15
+        },
+        {
           "year": 2026,
           "month": 8,
           "day": 9
@@ -3300,8 +3310,8 @@
           "day": 4
         }
       ],
-      "lat": 46.7686678405,
-      "lon": 23.5717252975
+      "lat": 46.7583,
+      "lon": 23.5862
     },
     {
       "id": 80,
@@ -3989,8 +3999,8 @@
           "day": 24
         }
       ],
-      "lat": 44.4223331273,
-      "lon": 26.1548381031
+      "lat": 44.4614,
+      "lon": 26.0725
     },
     {
       "id": 96,
@@ -4042,6 +4052,11 @@
       "link": "https://porolissumtrail.ro/",
       "link_fb": "https://www.facebook.com/profile.php?id=100093972856046",
       "editions": [
+        {
+          "year": 2027,
+          "month": 9,
+          "day": 25
+        },
         {
           "year": 2026,
           "month": 9,
@@ -4239,6 +4254,11 @@
       "link": "https://runnersclub.ro/crosul-divelor/",
       "link_fb": "https://www.facebook.com/RunnersClubRomania/",
       "editions": [
+        {
+          "year": 2027,
+          "month": 3,
+          "day": 6
+        },
         {
           "year": 2026,
           "month": 3,
@@ -4467,8 +4487,8 @@
           "day": 22
         }
       ],
-      "lat": 44.4223331273,
-      "lon": 26.1548481031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 110,
@@ -4626,8 +4646,8 @@
           "day": 16
         }
       ],
-      "lat": 44.4223331273,
-      "lon": 26.1548581031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 114,
@@ -5021,6 +5041,11 @@
       "link_fb": "https://www.facebook.com/Alergotura",
       "editions": [
         {
+          "year": 2027,
+          "month": 8,
+          "day": 1
+        },
+        {
           "year": 2026,
           "month": 8,
           "day": 1
@@ -5082,6 +5107,11 @@
       "link": "https://www.facebook.com/underdogbackyardultra",
       "link_fb": "https://www.facebook.com/underdogbackyardultra",
       "editions": [
+        {
+          "year": 2027,
+          "month": 8,
+          "day": 27
+        },
         {
           "year": 2026,
           "month": 8,
@@ -5147,6 +5177,11 @@
       "link": "https://alerglaplai.ro/",
       "link_fb": "https://www.facebook.com/Alergotura",
       "editions": [
+        {
+          "year": 2027,
+          "month": 9,
+          "day": 12
+        },
         {
           "year": 2026,
           "month": 9,
@@ -5301,7 +5336,7 @@
     },
     {
       "id": 135,
-      "name": "Semimaraton Călărași",
+      "name": "Semimaraton Alergarea de Sâmbătă Călărași",
       "location": "Călărași",
       "county": "CL",
       "type": "road",
@@ -5314,6 +5349,11 @@
       "link": "https://alergareadesambata.ro/",
       "link_fb": "https://www.facebook.com/alergareadesambata",
       "editions": [
+        {
+          "year": 2027,
+          "month": 10,
+          "day": 23
+        },
         {
           "year": 2026,
           "month": 10,
@@ -5402,8 +5442,8 @@
           "day": 8
         }
       ],
-      "lat": 44.4223331273,
-      "lon": 26.1548681031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 138,
@@ -5500,8 +5540,8 @@
           "event_link": "https://www.facebook.com/events/2105270947000505"
         }
       ],
-      "lat": 44.4223331273,
-      "lon": 26.1548781031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 141,
@@ -5569,6 +5609,11 @@
       "link": "https://ecorun.ro/",
       "link_fb": "https://www.facebook.com/EcoRunMoieciu/",
       "editions": [
+        {
+          "year": 2027,
+          "month": 5,
+          "day": 15
+        },
         {
           "year": 2026,
           "month": 5,
@@ -5640,9 +5685,9 @@
     },
     {
       "id": 146,
-      "name": "Gusterita Trail Run",
+      "name": "Gușterița Trail Run",
       "location": "Sibiu",
-      "location_details": "Pădurea Gusterita",
+      "location_details": "Pădurea Gușterița",
       "county": "SB",
       "type": "trail",
       "distances": [
@@ -5675,8 +5720,8 @@
           "day": 5
         }
       ],
-      "lat": 45.8167,
-      "lon": 24.1833
+      "lat": 45.7975,
+      "lon": 24.1508
     },
     {
       "id": 147,
@@ -5776,8 +5821,8 @@
           "day": 25
         }
       ],
-      "lat": 46.7686778405,
-      "lon": 23.5717152975
+      "lat": 46.7583,
+      "lon": 23.5833
     },
     {
       "id": 150,
@@ -5815,8 +5860,8 @@
           "day": 24
         }
       ],
-      "lat": 46.7686778405,
-      "lon": 23.5717252975
+      "lat": 46.75,
+      "lon": 23.55
     },
     {
       "id": 151,
@@ -5884,8 +5929,8 @@
           "day": 5
         }
       ],
-      "lat": 46.7686878405,
-      "lon": 23.5716852975
+      "lat": 46.75,
+      "lon": 23.5833
     },
     {
       "id": 153,
@@ -5922,8 +5967,8 @@
           "day": 21
         }
       ],
-      "lat": 46.7686878405,
-      "lon": 23.5716952975
+      "lat": 46.75,
+      "lon": 23.5333
     },
     {
       "id": 154,
@@ -5950,8 +5995,8 @@
           "day": 13
         }
       ],
-      "lat": 46.7686878405,
-      "lon": 23.5717052975
+      "lat": 46.75,
+      "lon": 23.5333
     },
     {
       "id": 155,
@@ -6144,8 +6189,8 @@
           "day": 9
         }
       ],
-      "lat": 44.4223431273,
-      "lon": 26.1548181031
+      "lat": 44.4138,
+      "lon": 26.1569
     },
     {
       "id": 161,
@@ -6257,8 +6302,8 @@
           "day": 9
         }
       ],
-      "lat": 46.7686878405,
-      "lon": 23.5717152975
+      "lat": 46.7697,
+      "lon": 23.5883
     },
     {
       "id": 165,
@@ -6365,8 +6410,8 @@
           "day": 9
         }
       ],
-      "lat": 47.0559509149,
-      "lon": 21.9395266774
+      "lat": 47.05,
+      "lon": 21.9333
     },
     {
       "id": 169,
@@ -6516,8 +6561,8 @@
           "day": 18
         }
       ],
-      "lat": 44.4223431273,
-      "lon": 26.1548281031
+      "lat": 44.4138,
+      "lon": 26.1569
     },
     {
       "id": 174,
@@ -6817,8 +6862,8 @@
           "day": 5
         }
       ],
-      "lat": 44.4223431273,
-      "lon": 26.1548381031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 183,
@@ -7058,8 +7103,8 @@
           "day": 29
         }
       ],
-      "lat": 46.7686878405,
-      "lon": 23.5717252975
+      "lat": 46.7667,
+      "lon": 23.6
     },
     {
       "id": 190,
@@ -7134,8 +7179,8 @@
           "event_link": "https://www.facebook.com/events/s/cros-caritabili-pasi-mari-pent/538184695571073/"
         }
       ],
-      "lat": 44.4223431273,
-      "lon": 26.1548481031
+      "lat": 44.4369,
+      "lon": 26.0475
     },
     {
       "id": 193,
@@ -7401,8 +7446,8 @@
           "day": 7
         }
       ],
-      "lat": 44.4223431273,
-      "lon": 26.1548581031
+      "lat": 44.4369,
+      "lon": 26.0475
     },
     {
       "id": 201,
@@ -7479,8 +7524,8 @@
           "day": 17
         }
       ],
-      "lat": 44.4223431273,
-      "lon": 26.1548681031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 204,
@@ -7917,8 +7962,8 @@
           "day": 24
         }
       ],
-      "lat": 44.4223431273,
-      "lon": 26.1548781031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 218,
@@ -8185,8 +8230,8 @@
           "day": 31
         }
       ],
-      "lat": 46.7686978405,
-      "lon": 23.5716952975
+      "lat": 46.7697,
+      "lon": 23.5883
     },
     {
       "id": 228,
@@ -8398,8 +8443,8 @@
           "event_link": "https://www.facebook.com/events/593173463798553/"
         }
       ],
-      "lat": 44.4223531273,
-      "lon": 26.1548181031
+      "lat": 44.4436,
+      "lon": 26.1256
     },
     {
       "id": 235,
@@ -8576,8 +8621,8 @@
           "event_link": "https://www.facebook.com/events/721069510299948"
         }
       ],
-      "lat": 44.4223531273,
-      "lon": 26.1548381031
+      "lat": 44.4244,
+      "lon": 26.175
     },
     {
       "id": 242,
@@ -9006,8 +9051,8 @@
           "day": 15
         }
       ],
-      "lat": 44.4223531273,
-      "lon": 26.1548481031
+      "lat": 44.4284,
+      "lon": 26.0965
     },
     {
       "id": 255,
@@ -9076,8 +9121,8 @@
           "day": 8
         }
       ],
-      "lat": 44.4223531273,
-      "lon": 26.1548581031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 257,
@@ -9147,8 +9192,8 @@
           "day": 1
         }
       ],
-      "lat": 46.7686978405,
-      "lon": 23.5717052975
+      "lat": 46.75,
+      "lon": 23.55
     },
     {
       "id": 259,
@@ -9938,6 +9983,11 @@
       "link_fb": "https://www.facebook.com/CorcovaFest/",
       "editions": [
         {
+          "year": 2027,
+          "month": 7,
+          "day": 24
+        },
+        {
           "year": 2026,
           "month": 7,
           "day": 4
@@ -10062,8 +10112,8 @@
           "event_link": "https://www.facebook.com/XiaomiRomania/posts/763698282676500/"
         }
       ],
-      "lat": 44.4223531273,
-      "lon": 26.1548681031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 286,
@@ -10338,8 +10388,8 @@
           "day": 23
         }
       ],
-      "lat": 46.7686978405,
-      "lon": 23.5717152975
+      "lat": 46.7528,
+      "lon": 23.5347
     },
     {
       "id": 295,
@@ -10732,6 +10782,11 @@
       "link": "https://azuga.trailrace.ro/",
       "link_fb": "https://www.facebook.com/AzugaTrailRace/",
       "editions": [
+        {
+          "year": 2027,
+          "month": 10,
+          "day": 16
+        },
         {
           "year": 2026,
           "month": 10,
@@ -11540,8 +11595,8 @@
           "event_link": "https://www.facebook.com/events/2230712520715597"
         }
       ],
-      "lat": 47.0559609149,
-      "lon": 21.9395066774
+      "lat": 47.0622,
+      "lon": 21.9339
     },
     {
       "id": 333,
@@ -11859,8 +11914,8 @@
           "day": 7
         }
       ],
-      "lat": 44.4223531273,
-      "lon": 26.1548781031
+      "lat": 44.4389,
+      "lon": 26.1228
     },
     {
       "id": 343,
@@ -11975,8 +12030,8 @@
           "event_link": "https://www.facebook.com/events/784142807922681"
         }
       ],
-      "lat": 44.4223631273,
-      "lon": 26.1548181031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 347,
@@ -12016,8 +12071,8 @@
           "event_link": "https://www.facebook.com/events/1461696034630597/"
         }
       ],
-      "lat": 44.4223631273,
-      "lon": 26.1548281031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 348,
@@ -12234,6 +12289,11 @@
       "link_fb": "https://www.facebook.com/profile.php?id=61556625965213",
       "editions": [
         {
+          "year": 2027,
+          "month": 10,
+          "day": 2
+        },
+        {
           "year": 2026,
           "month": 10,
           "day": 3
@@ -12447,8 +12507,8 @@
           "day": 4
         }
       ],
-      "lat": 44.4223631273,
-      "lon": 26.1548381031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 361,
@@ -12622,8 +12682,8 @@
           "event_link": "https://www.sun-plaza.ro/sun-challenge-2023/"
         }
       ],
-      "lat": 44.4223631273,
-      "lon": 26.1548481031
+      "lat": 44.3972,
+      "lon": 26.1347
     },
     {
       "id": 367,
@@ -12649,8 +12709,8 @@
           "day": 5
         }
       ],
-      "lat": 44.4223631273,
-      "lon": 26.1548581031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 368,
@@ -12945,8 +13005,8 @@
           "event_link": "https://www.facebook.com/events/s/hasmas-hagymas-trail-fest/1355180722914907/"
         }
       ],
-      "lat": 46.7167,
-      "lon": 25.583305
+      "lat": 46.7936,
+      "lon": 25.7978
     },
     {
       "id": 377,
@@ -12991,6 +13051,11 @@
       "link": "https://www.brasovmarathon.ro/night-challenge/",
       "link_fb": "https://www.facebook.com/brasovmarathon/",
       "editions": [
+        {
+          "year": 2027,
+          "month": 10,
+          "day": 22
+        },
         {
           "year": 2026,
           "month": 10,
@@ -13068,6 +13133,11 @@
       "link": "https://www.monortrail.run/",
       "link_fb": "https://www.facebook.com/profile.php?id=61578775119546",
       "editions": [
+        {
+          "year": 2027,
+          "month": 10,
+          "day": 23
+        },
         {
           "year": 2026,
           "month": 10,
@@ -13493,8 +13563,8 @@
           "day": 11
         }
       ],
-      "lat": 44.4223631273,
-      "lon": 26.1548681031
+      "lat": 44.4636,
+      "lon": 26.0814
     },
     {
       "id": 394,
@@ -13855,8 +13925,8 @@
           "event_link": "https://www.facebook.com/events/633159668661087/"
         }
       ],
-      "lat": 44.4223631273,
-      "lon": 26.1548781031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 405,
@@ -14226,8 +14296,8 @@
           "day": 28
         }
       ],
-      "lat": 44.4223731273,
-      "lon": 26.1548181031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 418,
@@ -14251,8 +14321,8 @@
           "event_link": "https://www.facebook.com/events/s/run-4-animals/1654806558857492/"
         }
       ],
-      "lat": 44.4223731273,
-      "lon": 26.1548281031
+      "lat": 44.413,
+      "lon": 26.155
     },
     {
       "id": 419,
@@ -14615,14 +14685,18 @@
         "5km",
         "2km"
       ],
-      "link": "",
-      "link_fb": "",
+      "link": "https://velopower.ro/",
+      "link_fb": "https://www.facebook.com/vprro/",
       "editions": [
+        {
+          "year": 2027,
+          "month": 4,
+          "day": 24
+        },
         {
           "year": 2026,
           "month": 10,
-          "day": 25,
-          "event_link": "https://www.facebook.com/events/1286122036398612"
+          "day": 25
         }
       ],
       "lat": 45.7667,
@@ -14753,8 +14827,8 @@
           "event_link": "https://eliterunning.ro/titan-park-run/inscrieri-5k-titan-park-run-2024/"
         }
       ],
-      "lat": 44.4223731273,
-      "lon": 26.1548381031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 438,
@@ -14998,8 +15072,8 @@
           "event_link": "https://www.itsybitsy.ro/alearga-alaturi-de-copilul-tau-la-cursele-colorate-de-la-supereroi-pentru-viata-2026/"
         }
       ],
-      "lat": 44.4223731273,
-      "lon": 26.1548481031
+      "lat": 44.4244,
+      "lon": 26.175
     },
     {
       "id": 448,
@@ -15797,8 +15871,8 @@
           "day": 22
         }
       ],
-      "lat": 44.4223731273,
-      "lon": 26.1548581031
+      "lat": 44.5083,
+      "lon": 26.0833
     },
     {
       "id": 481,
@@ -15965,8 +16039,8 @@
           "day": 17
         }
       ],
-      "lat": 44.4223731273,
-      "lon": 26.1548681031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 488,
@@ -16079,8 +16153,8 @@
           "day": 31
         }
       ],
-      "lat": 46.7687178405,
-      "lon": 23.5716852975
+      "lat": 46.75,
+      "lon": 23.5333
     },
     {
       "id": 492,
@@ -16166,8 +16240,8 @@
           "day": 21
         }
       ],
-      "lat": 44.4223731273,
-      "lon": 26.1548781031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 496,
@@ -16282,8 +16356,8 @@
           "day": 29
         }
       ],
-      "lat": 44.4223831273,
-      "lon": 26.1548181031
+      "lat": 44.4389,
+      "lon": 26.1228
     },
     {
       "id": 501,
@@ -16654,8 +16728,8 @@
           "day": 6
         }
       ],
-      "lat": 44.4223831273,
-      "lon": 26.1548281031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 516,
@@ -16979,8 +17053,8 @@
           "event_link": "https://www.facebook.com/events/1592307734995118"
         }
       ],
-      "lat": 44.4223831273,
-      "lon": 26.1548381031
+      "lat": 44.4436,
+      "lon": 26.1256
     },
     {
       "id": 528,
@@ -17045,8 +17119,8 @@
           "event_link": "https://olgagudynn.ro/cross-country-event/"
         }
       ],
-      "lat": 44.4223831273,
-      "lon": 26.1548481031
+      "lat": 44.42736904671278,
+      "lon": 26.09240325460678
     },
     {
       "id": 531,
@@ -17289,8 +17363,8 @@
           "event_link": "https://sportincomunitate.ro/camp-run-6-2023/"
         }
       ],
-      "lat": 44.4223831273,
-      "lon": 26.1548581031
+      "lat": 44.4333,
+      "lon": 26.0333
     },
     {
       "id": 542,
@@ -17311,8 +17385,8 @@
           "day": 28
         }
       ],
-      "lat": 44.4223831273,
-      "lon": 26.1548681031
+      "lat": 44.4694,
+      "lon": 26.0842
     },
     {
       "id": 543,
@@ -17897,8 +17971,8 @@
           "event_link": "https://www.facebook.com/events/1098269997823136"
         }
       ],
-      "lat": 45.75380648314605,
-      "lon": 21.22600548573397
+      "lat": 45.7511,
+      "lon": 21.2234
     },
     {
       "id": 569,
@@ -17943,8 +18017,8 @@
           "event_link": "https://www.facebook.com/events/875596634196675/"
         }
       ],
-      "lat": 44.42736904671278,
-      "lon": 26.09240325460678
+      "lat": 44.4045,
+      "lon": 26.1034
     },
     {
       "id": 571,
@@ -18006,7 +18080,7 @@
       "id": 573,
       "name": "Sanatate prin educatie: The Race",
       "location": "Recaș",
-      "county": "MS",
+      "county": "TM",
       "type": "road",
       "distances": [
         "10km",
@@ -18021,8 +18095,8 @@
           "day": 18
         }
       ],
-      "lat": 45.8046,
-      "lon": 21.5069
+      "lat": 45.7667,
+      "lon": 21.5
     },
     {
       "id": 574,
@@ -18224,8 +18298,8 @@
           "event_link": "https://www.facebook.com/events/1378866807492985"
         }
       ],
-      "lat": 44.1598,
-      "lon": 28.6348
+      "lat": 44.1806,
+      "lon": 28.6292
     },
     {
       "id": 583,
@@ -18340,8 +18414,8 @@
           "event_link": "https://www.facebook.com/photo/?fbid=1736710164170563"
         }
       ],
-      "lat": 47.05596091490953,
-      "lon": 21.93951167742133
+      "lat": 47.0622,
+      "lon": 21.9311
     },
     {
       "id": 588,
@@ -18431,8 +18505,8 @@
           "event_link": "https://www.facebook.com/events/794993929565158"
         }
       ],
-      "lat": 44.42736904671278,
-      "lon": 26.09240325460678
+      "lat": 44.4306,
+      "lon": 26.0028
     },
     {
       "id": 592,
@@ -18756,7 +18830,7 @@
       "id": 605,
       "name": "Opinca Trail - Holod Experience",
       "location": "Holod",
-      "county": "CS",
+      "county": "BH",
       "type": "trail",
       "distances": [
         "22km",
@@ -18767,13 +18841,18 @@
       "link_fb": "https://www.facebook.com/oradearunningculture2023",
       "editions": [
         {
+          "year": 2027,
+          "month": 9,
+          "day": 25
+        },
+        {
           "year": 2026,
           "month": 9,
           "day": 5
         }
       ],
-      "lat": 46.785648827799186,
-      "lon": 22.121587596966364
+      "lat": 46.7906,
+      "lon": 22.1275
     },
     {
       "id": 606,
@@ -18787,6 +18866,11 @@
       "link": "https://www.facebook.com/profile.php?id=61589628072369",
       "link_fb": "https://www.facebook.com/profile.php?id=61589628072369",
       "editions": [
+        {
+          "year": 2027,
+          "month": 9,
+          "day": 18
+        },
         {
           "year": 2026,
           "month": 9,
@@ -20261,8 +20345,8 @@
           "day": 14
         }
       ],
-      "lat": 46.1833,
-      "lon": 21.316705
+      "lat": 46.1866,
+      "lon": 21.3123
     },
     {
       "id": 672,
@@ -21110,6 +21194,52 @@
       ],
       "lat": 45.2692,
       "lon": 27.9575
+    },
+    {
+      "id": 710,
+      "name": "Coffee Run Brăila – Dar de Moș Nicolae",
+      "location": "Brăila",
+      "county": "BR",
+      "type": "road",
+      "distances": [
+        "9km",
+        "6km",
+        "3km"
+      ],
+      "link": "",
+      "link_fb": "",
+      "editions": [
+        {
+          "year": 2026,
+          "month": 12,
+          "day": 6,
+          "event_link": "https://www.facebook.com/events/1492959096269375"
+        }
+      ],
+      "lat": 45.2692,
+      "lon": 27.9575
+    },
+    {
+      "id": 711,
+      "name": "Christmas Run - Galați",
+      "location": "Galați",
+      "county": "GL",
+      "type": "road",
+      "distances": [
+        "-"
+      ],
+      "link": "",
+      "link_fb": "",
+      "editions": [
+        {
+          "year": 2026,
+          "month": 12,
+          "day": 19,
+          "event_link": "https://www.facebook.com/events/1536761566178518"
+        }
+      ],
+      "lat": 45.4353,
+      "lon": 28.05
     }
   ],
   "running_competitions_no_statistics": [
@@ -22421,6 +22551,29 @@
       ],
       "lat": 47.0106,
       "lon": 28.8638
+    },
+    {
+      "id": 0,
+      "name": "Christmas Trail Go",
+      "location": "Bender",
+      "location_details": "Republica Moldova",
+      "county": "MDA*",
+      "type": "trail",
+      "distances": [
+        "-"
+      ],
+      "link": "",
+      "link_fb": "",
+      "editions": [
+        {
+          "year": 2027,
+          "month": 1,
+          "day": 3,
+          "event_link": "https://www.facebook.com/events/1464338902519522/"
+        }
+      ],
+      "lat": 46.8228,
+      "lon": 29.4714
     }
   ]
 }

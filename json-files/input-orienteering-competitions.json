@@ -33,8 +33,8 @@
           "event_link": "https://www.facebook.com/events/1034383732648074"
         }
       ],
-      "lat": 45.6167,
-      "lon": 25.691
+      "lat": 45.515,
+      "lon": 25.8446
     },
     {
       "id": 3,
@@ -262,6 +262,43 @@
       ],
       "lat": 45.6427,
       "lon": 25.5887
+    },
+    {
+      "id": 15,
+      "name": "Cupa Politehnica Iași și Cupa Rediu lui Tătar",
+      "location": "Rediu",
+      "county": "IS",
+      "link": "",
+      "link_fb": "",
+      "editions": [
+        {
+          "year": 2026,
+          "month": 6,
+          "day": 27,
+          "event_link": "https://www.facebook.com/events/1927010127962725/"
+        }
+      ],
+      "lat": 47.1167,
+      "lon": 27.5333
+    },
+    {
+      "id": 16,
+      "name": "Cupa Moș Nicolae",
+      "location": "Bistrița",
+      "location_details": "Pădurea Schullerwald",
+      "county": "BN",
+      "link": "",
+      "link_fb": "",
+      "editions": [
+        {
+          "year": 2026,
+          "month": 12,
+          "day": 6,
+          "event_link": "https://www.facebook.com/events/s/cupa-mos-nicolae/3338288259706387"
+        }
+      ],
+      "lat": 47.1333,
+      "lon": 24.5
     }
   ],
   "orienteering_competitions_no_statistics": []

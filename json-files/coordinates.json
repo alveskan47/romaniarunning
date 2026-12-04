@@ -13959,6 +13959,20 @@
   },
   {
     "county": "MDA*",
+    "location": "Bender",
+    "location_details": "",
+    "lat": 46.8228,
+    "lon": 29.4714
+  },
+  {
+    "county": "MDA*",
+    "location": "Bender",
+    "location_details": "Republica Moldova",
+    "lat": 46.8228,
+    "lon": 29.4714
+  },
+  {
+    "county": "MDA*",
     "location": "Cahul",
     "location_details": "",
     "lat": 45.9,
@@ -18695,6 +18709,13 @@
     "location_details": "Pădurea Gusterita",
     "lat": 45.8167,
     "lon": 24.1833
+  },
+  {
+    "county": "SB",
+    "location": "Sibiu",
+    "location_details": "Pădurea Gușterița",
+    "lat": null,
+    "lon": null
   },
   {
     "county": "SB",
