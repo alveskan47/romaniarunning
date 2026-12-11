@@ -2468,6 +2468,11 @@
       "link_fb": "https://www.facebook.com/TrascauTrailRun/",
       "editions": [
         {
+          "year": 2027,
+          "month": 10,
+          "day": 9
+        },
+        {
           "year": 2026,
           "month": 10,
           "day": 10
@@ -8410,6 +8415,11 @@
       "link_fb": "https://www.facebook.com/sportforstrays/",
       "editions": [
         {
+          "year": 2027,
+          "month": 12,
+          "day": 4
+        },
+        {
           "year": 2026,
           "month": 12,
           "day": 5
@@ -14264,6 +14274,12 @@
       "link_fb": "",
       "editions": [
         {
+          "year": 2026,
+          "month": 12,
+          "day": 26,
+          "event_link": "https://www.facebook.com/events/1051316894669296/"
+        },
+        {
           "year": 2025,
           "month": 12,
           "day": 26,
@@ -15744,6 +15760,11 @@
       "link": "https://www.sascabike.ro/",
       "link_fb": "https://www.facebook.com/CheileNereiMTB/",
       "editions": [
+        {
+          "year": 2027,
+          "month": 6,
+          "day": 13
+        },
         {
           "year": 2026,
           "month": 9,

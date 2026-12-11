@@ -655,12 +655,17 @@
     },
     {
       "id": 36,
-      "name": "Cheile Nerei Mountainbike",
+      "name": "Cheile Nerei Bike & Trail Run Race",
       "location": "Sasca Montană",
       "county": "CS",
       "link": "https://www.sascabike.ro/",
       "link_fb": "https://www.facebook.com/CheileNereiMTB/",
       "editions": [
+        {
+          "year": 2027,
+          "month": 6,
+          "day": 12
+        },
         {
           "year": 2026,
           "month": 9,

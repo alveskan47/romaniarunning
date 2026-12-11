@@ -152,22 +152,22 @@ function renderCalendar() {
                 weekTotal += getCount(cd.getFullYear(), cd.getMonth(), cd.getDate());
             }
             const rowDate = getCellDate(i, startOffset, prevMonthDays, prevYear, prevMonth, year, month, daysInMonth, nextYear, nextMonth);
-            cells += `<tr><td class="calendar-week-cell">${getISOWeek(rowDate)}<br><span class="badge ${weekBadgeClass(weekTotal)}">${weekTotal}</span></td>`;
+            cells += `<tr><td class="calendar-week-cell calendar-clickable" data-week="${getISOWeek(rowDate)}">${getISOWeek(rowDate)}<br><span class="badge ${weekBadgeClass(weekTotal)}">${weekTotal}</span></td>`;
         }
 
         if (i < startOffset) {
             const d = prevMonthDays - startOffset + 1 + i;
             const count = getCount(prevYear, prevMonth, d);
-            cells += `<td class="calendar-day calendar-overflow">${formatDate(d, prevMonth, prevYear)}<br><span class="badge ${dayBadgeClass(count)}">${count}</span></td>`;
+            cells += `<td class="calendar-day calendar-overflow calendar-clickable" data-date="${dayKey(prevYear, prevMonth + 1, d)}" data-week="${getISOWeek(new Date(prevYear, prevMonth, d))}">${formatDate(d, prevMonth, prevYear)}<br><span class="badge ${dayBadgeClass(count)}">${count}</span></td>`;
         } else {
             const d = i - startOffset + 1;
             if (d <= daysInMonth) {
                 const isToday = isCurrentMonth && d === todayDate;
                 const count = getCount(year, month, d);
-                cells += `<td class="calendar-day${isToday ? ' calendar-today' : ''}">${formatDate(d, month, year)}<br><span class="badge ${dayBadgeClass(count)}">${count}</span></td>`;
+                cells += `<td class="calendar-day calendar-clickable${isToday ? ' calendar-today' : ''}" data-date="${dayKey(year, month + 1, d)}" data-week="${getISOWeek(new Date(year, month, d))}">${formatDate(d, month, year)}<br><span class="badge ${dayBadgeClass(count)}">${count}</span></td>`;
             } else {
                 const count = getCount(nextYear, nextMonth, nextDayCounter);
-                cells += `<td class="calendar-day calendar-overflow">${formatDate(nextDayCounter, nextMonth, nextYear)}<br><span class="badge ${dayBadgeClass(count)}">${count}</span></td>`;
+                cells += `<td class="calendar-day calendar-overflow calendar-clickable" data-date="${dayKey(nextYear, nextMonth + 1, nextDayCounter)}" data-week="${getISOWeek(new Date(nextYear, nextMonth, nextDayCounter))}">${formatDate(nextDayCounter, nextMonth, nextYear)}<br><span class="badge ${dayBadgeClass(count)}">${count}</span></td>`;
                 nextDayCounter++;
             }
         }
@@ -227,10 +227,10 @@ async function renderRacesList() {
     for (const wk of weekOrder) {
         const days = weeks[wk];
         if (!days || days.length === 0) continue;
-        html += `<div class="races-week"><h5>${t('calendar.weekHeading', { week: wk })}</h5>`;
+        html += `<div class="races-week" data-week="${wk}"><h5>${t('calendar.weekHeading', { week: wk })}</h5>`;
         for (const { day, month: m, year: y, events } of days) {
             const dow = DAY_ABBR[new Date(y, m, day).getDay()];
-            html += `<p class="mb-1"><strong>${dow} ${formatDate(day, m, y)}</strong></p>`;
+            html += `<p class="mb-1" data-date="${dayKey(y, m + 1, day)}"><strong>${dow} ${formatDate(day, m, y)}</strong></p>`;
             html += '<ul class="list-unstyled ms-3 mb-2">';
             for (const e of events) {
                 const sportPrefix = selectedSport === 'all' ? `(${formatSportName(e.sport)}) - ` : '';
@@ -302,8 +302,28 @@ function renderCalendarHeader() {
         `<th class="calendar-week-col">${t('calendar.week')}</th>${mondayFirst}`;
 }
 
+/**
+ * Scrolls the races list to the clicked day (or its week if the day has no races)
+ */
+function scrollToRaces(cell) {
+    const list = document.getElementById('races-list');
+    const byAttr = (attr, val) => [...list.querySelectorAll(`[${attr}]`)].find(el => el.getAttribute(attr) === val);
+    const target = (cell.dataset.date && byAttr('data-date', cell.dataset.date))
+        || (cell.dataset.week && byAttr('data-week', cell.dataset.week));
+    if (!target) return;
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    target.classList.remove('race-highlight');
+    void target.offsetWidth;
+    target.classList.add('race-highlight');
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     renderCalendarHeader();
+
+    document.getElementById('calendar-body').addEventListener('click', e => {
+        const cell = e.target.closest('.calendar-clickable');
+        if (cell) scrollToRaces(cell);
+    });
 
     // Initialize sport (from URL, if provided)
     selectedSport = getSportFromUrl();
