@@ -55,12 +55,17 @@
     },
     {
       "id": 4,
-      "name": "Winter Run Vâlcea - Oltenia Forest Run",
+      "name": "Winter Run Vâlcea – Buridava",
       "location": "Ocnele Mari",
       "county": "VL",
-      "link": "https://www.ecosport.ro/",
-      "link_fb": "https://www.facebook.com/ecosport.ecosport",
+      "link": "https://new.ecosport.ro/winter-run-valcea-buridava/",
+      "link_fb": "https://www.facebook.com/buridava2025",
       "editions": [
+        {
+          "year": 2027,
+          "month": 2,
+          "day": 7
+        },
         {
           "year": 2026,
           "month": 2,

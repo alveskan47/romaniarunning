@@ -556,8 +556,8 @@
       "editions": [
         {
           "year": 2027,
-          "month": 6,
-          "day": 25
+          "month": 8,
+          "day": 18
         },
         {
           "year": 2026,
@@ -892,6 +892,12 @@
       "link": "",
       "link_fb": "",
       "editions": [
+        {
+          "year": 2027,
+          "month": 8,
+          "day": 29,
+          "event_link": "https://www.facebook.com/events/1019848364531678"
+        },
         {
           "year": 2026,
           "month": 8,

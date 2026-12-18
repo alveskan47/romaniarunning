@@ -160,15 +160,15 @@
     "sport": "running"
   },
   {
-    "name": "Winter Run Vâlcea - Oltenia Forest Run",
+    "name": "Winter Run Vâlcea – Buridava",
     "location": "Ocnele Mari",
     "location_details": "",
     "display_date": "Sat 07-Feb-2026",
     "county": "VL",
     "type": "",
     "distances": [],
-    "link": "https://www.ecosport.ro/",
-    "link_fb": "https://www.facebook.com/ecosport.ecosport",
+    "link": "https://new.ecosport.ro/winter-run-valcea-buridava/",
+    "link_fb": "https://www.facebook.com/buridava2025",
     "id": 4,
     "year": 2026,
     "month": 2,
@@ -230,7 +230,7 @@
       "21km(845m↑)",
       "6km(270m↑)"
     ],
-    "link": "https://www.ecosport.ro/winter-run-valcea-buridava/",
+    "link": "https://new.ecosport.ro/winter-run-valcea-buridava/",
     "link_fb": "https://www.facebook.com/buridava2025",
     "id": 35,
     "year": 2026,
@@ -8230,7 +8230,7 @@
     "sport": "running"
   },
   {
-    "name": "Cheile Nerei Mountainbike",
+    "name": "Cheile Nerei Bike & Trail Run Race",
     "location": "Sasca Montană",
     "location_details": "",
     "display_date": "Sat 05-Sep-2026",
@@ -14503,6 +14503,26 @@
     "day": 20,
     "lat": 45.2692,
     "lon": 27.9575,
+    "sport": "running"
+  },
+  {
+    "name": "Mureș Christmas Run",
+    "location": "Târgu Mureș",
+    "location_details": "Platoul Cornesti",
+    "display_date": "Sat 26-Dec-2026",
+    "county": "MS",
+    "type": "trail",
+    "distances": [
+      "-"
+    ],
+    "link": "https://www.facebook.com/events/1051316894669296/",
+    "link_fb": "",
+    "id": 416,
+    "year": 2026,
+    "month": 12,
+    "day": 26,
+    "lat": 46.558305,
+    "lon": 24.57501,
     "sport": "running"
   },
   {

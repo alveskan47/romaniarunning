@@ -81,13 +81,49 @@
       "name": "Ski & Snowboard 4 x Cross",
       "location": "Păltiniș",
       "county": "SB",
-      "link": "https://www.facebook.com/events/1131046282673008",
+      "link": "",
       "link_fb": "",
       "editions": [
         {
           "year": 2027,
           "month": 1,
-          "day": 16
+          "day": 16,
+          "event_link": "https://www.facebook.com/events/1131046282673008"
+        }
+      ],
+      "lat": 45.55,
+      "lon": 23.9667
+    },
+    {
+      "id": 6,
+      "name": "Mureș Skimo Challenge",
+      "location": "Sovata",
+      "county": "MS",
+      "link": "https://www.facebook.com/profile.php?id=61596022623671",
+      "link_fb": "https://www.facebook.com/profile.php?id=61596022623671",
+      "editions": [
+        {
+          "year": 2027,
+          "month": 2,
+          "day": 5
+        }
+      ],
+      "lat": 46.5833,
+      "lon": 25.0667
+    },
+    {
+      "id": 7,
+      "name": "Pro Ski Cupa Sperantelor",
+      "location": "Păltiniș",
+      "county": "SB",
+      "link": "",
+      "link_fb": "",
+      "editions": [
+        {
+          "year": 2027,
+          "month": 1,
+          "day": 16,
+          "event_link": "https://www.facebook.com/events/1711167310744725"
         }
       ],
       "lat": 45.55,

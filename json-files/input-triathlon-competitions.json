@@ -202,6 +202,11 @@
       "link_fb": "https://www.facebook.com/triathlon.pantelimon",
       "editions": [
         {
+          "year": 2027,
+          "month": 6,
+          "day": 19
+        },
+        {
           "year": 2026,
           "month": 9,
           "day": 20

@@ -1416,9 +1416,14 @@
         "21km(845m↑)",
         "6km(270m↑)"
       ],
-      "link": "https://www.ecosport.ro/winter-run-valcea-buridava/",
+      "link": "https://new.ecosport.ro/winter-run-valcea-buridava/",
       "link_fb": "https://www.facebook.com/buridava2025",
       "editions": [
+        {
+          "year": 2027,
+          "month": 2,
+          "day": 6
+        },
         {
           "year": 2026,
           "month": 2,
@@ -3004,6 +3009,11 @@
       "link": "https://www.sepsirun.ro/trasee",
       "link_fb": "https://www.facebook.com/sepsirun.ro",
       "editions": [
+        {
+          "year": 2027,
+          "month": 6,
+          "day": 12
+        },
         {
           "year": 2026,
           "month": 6,
@@ -11133,7 +11143,7 @@
         {
           "year": 2027,
           "month": 9,
-          "day": 17
+          "day": 18
         },
         {
           "year": 2026,
@@ -11371,6 +11381,11 @@
       "link": "https://sighisoara10k.ro/",
       "link_fb": "https://www.facebook.com/profile.php?id=61576868926816",
       "editions": [
+        {
+          "year": 2027,
+          "month": 9,
+          "day": 5
+        },
         {
           "year": 2026,
           "month": 9,
@@ -14377,6 +14392,11 @@
       "link": "https://trtn.ro/",
       "link_fb": "https://www.facebook.com/trailruntaranasaudului",
       "editions": [
+        {
+          "year": 2027,
+          "month": 5,
+          "day": 15
+        },
         {
           "year": 2026,
           "month": 5,
@@ -19098,6 +19118,12 @@
       "link_fb": "",
       "editions": [
         {
+          "year": 2027,
+          "month": 8,
+          "day": 29,
+          "event_link": "https://www.facebook.com/events/1019848364531678"
+        },
+        {
           "year": 2026,
           "month": 8,
           "day": 29,
@@ -21261,6 +21287,28 @@
       ],
       "lat": 45.4353,
       "lon": 28.05
+    },
+    {
+      "id": 712,
+      "name": "Tura de 1 Ianuarie - Timișoara",
+      "location": "Timișoara",
+      "county": "TM",
+      "type": "road",
+      "distances": [
+        "-"
+      ],
+      "link": "",
+      "link_fb": "",
+      "editions": [
+        {
+          "year": 2027,
+          "month": 1,
+          "day": 1,
+          "event_link": "https://www.facebook.com/events/1141402235381767"
+        }
+      ],
+      "lat": 45.75380648314605,
+      "lon": 21.22600548573397
     }
   ],
   "running_competitions_no_statistics": [
